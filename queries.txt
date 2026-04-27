@@ -1,0 +1,11 @@
+SELECT COUNT(id)AS count_of_bills_with_payment
+2 FROM bill
+3 WHERE is_payed=1;
+
+SELECT count(id) AS count_of_bills_with_fine
+FROM bil1
+WHERE fine_amount IS NOT NULL;
+
+SELECT MIN(fine_amount) AS min_fine_amount
+2 FRoM bill
+3 WHERE fine_amount IS NOT NULL AND fine_amount > 0;
